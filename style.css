@@ -1,0 +1,196 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    transition: .5s;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+body{
+    background-color: #202C36;
+}
+
+.header{
+    padding: 30px 0;
+    background-color: #2B3844;
+    box-shadow: 0px 2px 4px 0px #0000000E;
+}
+
+.nav__bar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.logo{
+    color: white;
+    font-weight: 800;
+    font-style: 24px;
+}
+
+.dark{
+    font-weight: 500;
+    color: white;
+}
+
+.main{
+    padding: 50px 0;
+}
+
+form{
+    margin-bottom: 50px;
+    max-width: 488px;
+    width: 100%;
+    background-color: #2b3844;
+    box-shadow: 0px 2px 9px 0px #0000000E;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0 15px;
+    border-radius: 8px;
+}
+
+form button{
+    border: none;
+    background-color: transparent;
+    outline: none;
+    border-color: transparent;
+    font-style: 18px;
+    color: rgb(0, 0, 0);
+}
+
+form input{
+    line-height: 20px;
+    background-color: transparent;
+    color: rgb(255, 255, 255);
+    border: none;
+    outline: none;
+    border-color: transparent;
+}
+
+.card {
+    background-color: #2B3844;
+    border-radius: 8px;
+    box-shadow: 0px 0px 7px 2px #00000008;
+    padding-bottom: 35px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    overflow: hidden;
+    flex-direction: column;
+    color: white;
+    font-style: 22px;
+}
+
+.card img {
+    width: 100%;
+    height: 145px;
+    
+}
+
+.card p {
+    padding: 15px;
+    margin: 0;
+    color: rgb(0, 0, 0);
+    
+}
+
+.flags{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+
+}
+
+.dark i {
+    display: none;
+
+}
+
+
+@media (max-width:1210px) {
+    .card{
+        width: 245px;
+    }
+}
+@media (max-width:1110px) {
+    .card{
+        width: 235px;
+        font-style: 18px;
+    }
+}
+@media (max-width:1070px) {
+    .card{
+        width: 245px;
+        font-style: 20px;
+    }
+
+    .flags{
+        justify-content: space-evenly;
+    }
+}
+@media (max-width:835px) {
+    .card{
+        width: 270px;
+        font-style: 22px;
+    }
+
+   
+}
+@media (max-width:615px) {
+    .card{
+        width: 245px;
+        font-style: 20px;
+    }
+    .logo{
+        font-style: 20px;
+    }
+   form{
+    height: 45px;
+    max-width: 380px;
+   }
+}
+@media (max-width:560px) {
+    .card{
+        width: 270px;
+        font-style: 22px;
+    }
+  .header{
+    padding: 20px 0;
+  }
+   
+}
+
+
+@media (max-width:400px) {
+   
+    .logo{
+        font-style: 20px;
+    }
+
+    .dark{
+      font-style: 14px;  
+    }
+
+    .dark span{
+        display: none;
+    }
+
+    .dark i{
+        display: block;
+    }
+}
+
